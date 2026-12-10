@@ -1,0 +1,34 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #111827; line-height: 1.6; background: #ffffff; }
+.container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+.header { border-bottom: 1px solid #e5e7eb; position: sticky; top: 0; background: #fff; }
+.nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.logo { font-size: 24px; font-weight: 800; color: #111827; text-decoration: none; }
+.logo span { color: #2563eb; }
+nav a { margin-left: 20px; color: #374151; text-decoration: none; font-weight: 600; }
+.btn { display: inline-block; background: #2563eb; color: #fff; padding: 12px 22px; border-radius: 8px; text-decoration: none; font-weight: 700; }
+.btn-small { padding: 8px 14px; }
+.btn-ghost { background: #fff; color: #111827; border: 1px solid #d1d5db; }
+.hero { padding: 80px 0 60px; background: #f8fafc; }
+.eyebrow { color: #2563eb; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 13px; }
+h1 { font-size: 52px; line-height: 1.05; margin: 12px 0 16px; }
+.lead { font-size: 19px; color: #4b5563; max-width: 640px; }
+.actions { margin: 28px 0; display: flex; gap: 12px; flex-wrap: wrap; }
+.stats { display: flex; gap: 40px; margin-top: 36px; flex-wrap: wrap; }
+.stats strong { display: block; font-size: 26px; }
+.stats span { color: #6b7280; }
+.section { padding: 64px 0; }
+.section-alt { background: #f8fafc; }
+h2 { font-size: 32px; margin-bottom: 8px; }
+.section-lead { color: #4b5563; margin-bottom: 28px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+.card { border: 1px solid #e5e7eb; border-radius: 12px; padding: 24px; background: #fff; }
+.card h3 { margin-bottom: 8px; }
+.steps { list-style: none; display: grid; gap: 16px; margin-top: 20px; }
+.steps li { border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; }
+.steps strong { display: block; font-size: 18px; margin-bottom: 4px; }
+.contact { text-align: center; }
+.contact .btn { margin: 20px 0 12px; }
+.small { color: #6b7280; font-size: 14px; }
+.footer { padding: 24px 0; border-top: 1px solid #e5e7eb; color: #6b7280; text-align: center; }
+@media (max-width: 640px) { h1 { font-size: 36px; } nav a:not(.btn) { display: none; } }
